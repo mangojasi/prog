@@ -27,7 +27,7 @@ class IntList {
         return head.content;
     }
 
-    public boolean dropFirst() {    // mit weiterschiebung von head entfernen
+    public boolean dropFirst() {    // entfernung von head
         if (head == null) {
             return false;
         }
@@ -47,7 +47,7 @@ class IntList {
         c.next = new ListCell(x, null);
     }
 
-    public Integer getLast() {      // bis zum ende laufen und den wert zurückgeben
+    public Integer getLast() {      // den wert am ende zurückgeben
         if (head == null) {
             return null;
         }
@@ -58,7 +58,7 @@ class IntList {
         return c.content;
     }
 
-    public boolean dropLast() {     // bis vorletzte zeile und den nächsten auf null
+    public boolean dropLast() {     // bis letzte zelle und den nächsten auf null
         if (head == null) {
             return false;
         }
@@ -74,7 +74,7 @@ class IntList {
         return true;
     }
 
-    public void remove(int x) {     // alle x am anfang, den rest skippen
+    public void remove(int x) {     // alle x werden geskippt
         // remove all list elements where content is equal to x
         ListCell c = head;
 
